@@ -1,0 +1,27 @@
+# API
+fastapi
+uvicorn[standard]
+
+# Frontend
+streamlit
+requests
+
+# Database
+sqlalchemy
+psycopg2-binary
+
+# Configuration
+python-dotenv
+pydantic-settings
+
+# LangChain
+langchain
+langchain-core
+langchain-classic
+langchain-google-genai
+
+# Search
+langchain-tavily
+
+# Rate Limiting
+slowapi

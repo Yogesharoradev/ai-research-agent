@@ -1,0 +1,59 @@
+# Environment variables and secrets
+
+.env
+.env.\*
+!.env.example
+
+# Python
+
+**pycache**/
+_.py[cod]
+_$py.class
+.Python
+\*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+
+.venv/
+venv/
+env/
+ENV/
+
+# Streamlit
+
+.streamlit/secrets.toml
+
+# IDEs and editors
+
+.vscode/
+.idea/
+_.swp
+_.swo
+
+# OS files
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+
+\*.log
+
+# Local databases / generated data
+
+_.sqlite
+_.sqlite3
+\*.db
+
+# Build artifacts
+
+build/
+dist/
+\*.egg-info/
